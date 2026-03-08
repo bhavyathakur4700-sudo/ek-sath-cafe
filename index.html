@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ek Saath Cafe</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* keep sections centered */
+
+.section{
+padding:90px 8%;
+max-width:1200px;
+margin-left:auto;
+margin-right:auto;
+}
+
+/* fix instagram embed overflow */
+
+.gallery iframe{
+width:100%;
+max-width:100%;
+height:420px;
+border:none;
+}
+
+/* keep grid centered */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+justify-content:center;
+gap:25px;
+}
+
+body{
+background:#f4efe8;
+color:#2b2b2b;
+}
+
+/* NAV */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#ffffffee;
+backdrop-filter:blur(6px);
+display:flex;
+justify-content:space-between;
+padding:18px 8%;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.5)),
+url("https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:70px;
+letter-spacing:3px;
+}
+
+.hero p{
+margin-top:10px;
+font-size:20px;
+}
+
+.section{
+padding:90px 8%;
+}
+
+.title{
+text-align:center;
+font-size:36px;
+margin-bottom:60px;
+}
+
+/* MENU */
+
+<section id="menu" class="section">
+
+<h2 class="title">Menu</h2>
+
+<div class="menu-grid">
+
+<div class="menu-card"><h3>Espresso</h3><p>Strong single shot coffee</p></div>
+<div class="menu-card"><h3>Americano</h3><p>Espresso diluted with hot water</p></div>
+<div class="menu-card"><h3>Cappuccino</h3><p>Classic espresso milk foam</p></div>
+<div class="menu-card"><h3>Cafe Latte</h3><p>Espresso with steamed milk</p></div>
+<div class="menu-card"><h3>Hazelnut Latte</h3><p>Flavoured latte</p></div>
+<div class="menu-card"><h3>Caramel Latte</h3><p>Coffee with caramel syrup</p></div>
+<div class="menu-card"><h3>Mocha</h3><p>Chocolate coffee blend</p></div>
+<div class="menu-card"><h3>Vietnamese Cold Coffee</h3><p>Signature strong iced coffee</p></div>
+<div class="menu-card"><h3>Cold Coffee</h3><p>Classic cafe iced coffee</p></div>
+<div class="menu-card"><h3>Chocolate Frappe</h3><p>Blended iced coffee drink</p></div>
+
+<div class="menu-card"><h3>Nutella Shake</h3><p>Chocolate hazelnut shake</p></div>
+<div class="menu-card"><h3>Oreo Shake</h3><p>Shake blended with Oreo cookies</p></div>
+<div class="menu-card"><h3>KitKat Shake</h3><p>Chocolate KitKat shake</p></div>
+<div class="menu-card"><h3>Cold Chocolate</h3><p>Chilled chocolate drink</p></div>
+<div class="menu-card"><h3>Hot Chocolate</h3><p>Rich warm chocolate</p></div>
+
+<div class="menu-card"><h3>Margherita Pizza</h3><p>Classic mozzarella pizza</p></div>
+<div class="menu-card"><h3>Farmhouse Pizza</h3><p>Loaded veggie pizza</p></div>
+<div class="menu-card"><h3>Panner Makhani Pizza</h3><p>Creamy paneer pizza</p></div>
+<div class="menu-card"><h3>Cheese Burst Pizza</h3><p>Extra cheese pizza</p></div>
+<div class="menu-card"><h3>Veggie Supreme Pizza</h3><p>Mixed vegetable pizza</p></div>
+
+<div class="menu-card"><h3>White Sauce Pasta</h3><p>Creamy Alfredo pasta</p></div>
+<div class="menu-card"><h3>Red Sauce Pasta</h3><p>Tomato basil pasta</p></div>
+<div class="menu-card"><h3>Pink Sauce Pasta</h3><p>Tomato cream pasta</p></div>
+
+<div class="menu-card"><h3>Garlic Bread</h3><p>Classic garlic toast</p></div>
+<div class="menu-card"><h3>Cheese Garlic Bread</h3><p>Garlic bread with cheese</p></div>
+<div class="menu-card"><h3>Peri Peri Fries</h3><p>Spicy seasoned fries</p></div>
+<div class="menu-card"><h3>Classic Fries</h3><p>Golden crispy fries</p></div>
+<div class="menu-card"><h3>Cheese Fries</h3><p>Fries topped with cheese</p></div>
+<div class="menu-card"><h3>Cheese Sticks</h3><p>Crispy mozzarella sticks</p></div>
+
+<div class="menu-card"><h3>Chocolate Brownie</h3><p>Warm brownie dessert</p></div>
+<div class="menu-card"><h3>New York Cheesecake</h3><p>Creamy baked cheesecake</p></div>
+
+</div>
+
+</section>
+
+/* LOCATIONS */
+
+.locations{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:40px;
+}
+
+.location-card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+iframe{
+width:100%;
+height:250px;
+border:none;
+border-radius:10px;
+margin-top:15px;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:25px;
+}
+
+/* ORDER */
+
+.order{
+text-align:center;
+}
+
+.order a{
+display:inline-block;
+padding:14px 28px;
+margin:10px;
+background:#c56a2d;
+color:white;
+border-radius:30px;
+text-decoration:none;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+font-size:18px;
+}
+
+.contact a{
+color:#c56a2d;
+text-decoration:none;
+}
+
+footer{
+background:#2b2b2b;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h3>Ek Saath</h3>
+
+<div>
+<a href="#menu">Menu</a>
+<a href="#locations">Locations</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+
+
+<section class="hero">
+
+<div>
+
+<h1>Ek Saath</h1>
+<p>Specialty Coffee & Pizzeria</p>
+
+</div>
+
+</section>
+
+
+
+<section id="menu" class="section">
+
+<h2 class="title">Popular Menu</h2>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+<h3>Vietnamese Cold Coffee</h3>
+<p>Signature strong iced coffee</p>
+</div>
+
+<div class="menu-card">
+<h3>Cappuccino</h3>
+<p>Classic espresso with milk foam</p>
+</div>
+
+<div class="menu-card">
+<h3>Nutella Shake</h3>
+<p>Chocolate hazelnut thick shake</p>
+</div>
+
+<div class="menu-card">
+<h3>Paneer Makhani Pizza</h3>
+<p>Creamy paneer pizza</p>
+</div>
+
+<div class="menu-card">
+<h3>Garlic Bread</h3>
+<p>Buttery toasted bread</p>
+</div>
+
+<div class="menu-card">
+<h3>Cheese Sticks</h3>
+<p>Crispy mozzarella sticks</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="locations" class="section">
+
+<h2 class="title">Our Locations</h2>
+
+<div class="locations">
+
+<div class="location-card">
+
+<h3>Ek Saath Cafe</h3>
+
+<p>Shop 5, A-44</p>
+<p>Nehru Nagar East</p>
+<p>Bhilai, Chhattisgarh</p>
+
+<iframe src="https://maps.google.com/maps?q=Ek%20Saath%20Cafe%20Nehru%20Nagar%20Bhilai&z=15&output=embed"></iframe>
+
+</div>
+
+
+<div class="location-card">
+
+<h3>Ek Saath Specialty Coffee & Pizzeria</h3>
+
+<p>Junwani Road</p>
+<p>Smriti Nagar</p>
+<p>Bhilai, Chhattisgarh</p>
+
+<iframe src="https://maps.google.com/maps?q=Ek%20Saath%20Specialty%20Coffee%20Pizzeria%20Bhilai&z=15&output=embed"></iframe>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="gallery" class="section">
+
+<h2 class="title">Instagram Gallery</h2>
+
+<div class="gallery">
+
+<iframe src="https://www.instagram.com/p/C7EyrAmtaR1/embed"></iframe>
+
+<iframe src="https://www.instagram.com/reel/DKEjxZxTufB/embed"></iframe>
+
+<iframe src="https://www.instagram.com/reel/DKmGdGvNDv9/embed"></iframe>
+
+<iframe src="https://www.instagram.com/reel/DQjDqZ0DVEX/embed"></iframe>
+
+</div>
+
+</section>
+
+
+
+<section class="section order">
+
+<h2 class="title">Order Online</h2>
+
+<a href="https://www.zomato.com/durg-bhilai/ek-saath-nehru-nagar/order">
+Order on Zomato
+</a>
+
+<a href="https://www.swiggy.com/city/bhilai/ek-saath-specialty-coffee-and-pizzeria">
+Order on Swiggy
+</a>
+
+</section>
+
+
+
+<section id="contact" class="section">
+
+<h2 class="title">Contact</h2>
+
+<div class="contact">
+
+<p>Phone: +91 8109800010</p>
+
+<p>Email: eksaathcafe@gmail.com</p>
+
+<p>
+Instagram:
+<a href="https://instagram.com/eksaathindia">@eksaathindia</a>
+</p>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+© Ek Saath Cafe
+
+</footer>
+
+
+</body>
+</html>
